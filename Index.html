@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <nav id="">
+    <nav>
         <ul>
             <li><a href="#home-section">Home</a></li>
             <li><a href="#about-section">About</a></li>
@@ -18,39 +18,55 @@
         </ul>
     </nav>
     <main>
-        <section id="home-section" aria-describedby="intro">
-            <p id="intro">Hello I am <span>Sachinder</span></p>
+        <section id="home-section" aria-describedby="intro-1">
+            <div id="home-content">
+                <div id="intro-1">Hello, I'm <span>Sachinder</span>.</div>
+                <div id="intro-2">I'm a .NET Full Stack Developer.</div>
+                <a #href="#project-section">
+                    View my work
+                    <svg class="button__arrow" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24">
+                        <title>arrow-right</title>
+                        <path
+                            d="M11.293 5.707l5.293 5.293h-11.586c-0.552 0-1 0.448-1 1s0.448 1 1 1h11.586l-5.293 5.293c-0.391 0.391-0.391 1.024 0 1.414s1.024 0.391 1.414 0l7-7c0.092-0.092 0.166-0.202 0.217-0.324 0.101-0.245 0.101-0.521 0-0.766-0.049-0.118-0.121-0.228-0.217-0.324l-7-7c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z">
+                        </path>
+                    </svg>
+                </a>
+            </div>
         </section>
-        <section id="about-section" aria-describedby="about">
-            <h2 id="about">About</h2>
-            <p>4.3 Years of experience in development of applications using ASP.NET MVC and
+        <section id="about-section" aria-describedby="about-heading">
+            <h2 id="about-heading">
+                About
+            </h2>
+            <p class="about-text">I have 4.3 Years of experience in development of applications using ASP.NET MVC and
                 Web technologies like JQuery, bootstrap.</p>
         </section>
-        <section id="project-section" aria-describedby="projects">
-            <h2 id="projects">Projects</h2>
-            <div>
+        <section id="project-section" aria-describedby="project-heading">
+            <h2 id="project-heading">
+                Projects
+            </h2>
+            <div class="project-1">
                 <img src="images/project-1.jfif">
+                <div>
+                    <h2>Project 1</h2>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate, vitae.
+                    </p>
+                </div>
             </div>
-            <div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda itaque ducimus illum veniam
-                    corporis quo totam sapiente dolorem nulla. Ad nesciunt rerum enim dicta aspernatur fugiat aperiam,
-                    maiores quibusdam hic?</p>
-            </div>
-            <div>
+            <div class="project-2">
+                <div>
+                    <h2>Project 2</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, explicabo.</p>
+                </div>
                 <img src="images/project-1.jfif">
-            </div>
-            <div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda itaque ducimus illum veniam
-                    corporis quo totam sapiente dolorem nulla. Ad nesciunt rerum enim dicta aspernatur fugiat aperiam,
-                    maiores quibusdam hic?</p>
             </div>
         </section>
-        <section id="contact-section" aria-describedby="contact">
-            <h2 id="contact">Contact</h2>
-            <input type="text" placeholder="Name">
-            <input type="email" placeholder="Email">
+        <section id="contact-section" aria-describedby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <input type="text" placeholder="Name"/>
+            <input type="email" placeholder="Email"/>
             <textarea placeholder="Message"></textarea>
-            <button>Submit</button>
+            <button>SUBMIT</button>
         </section>
     </main>
 
