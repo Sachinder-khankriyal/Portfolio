@@ -44,10 +44,12 @@ nav>ul {
     justify-content: space-around;
     margin-right: 10rem;
 }
-a{
+
+a {
     text-decoration: none;
     color: inherit;
 }
+
 /*descendant selector -> child of nav li nested at any level*/
 nav li a {
     font-size: 2rem;
@@ -237,16 +239,15 @@ nav li a:hover {
     height: 55px;
 }
 
-.skills_item--name{
+.skills_item--name {
     font-size: 1.2rem;
     font-weight: 600;
     line-height: 1;
     letter-spacing: 1px;
-
 }
 
 /* projects section */
-.projects{
+.projects {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -265,7 +266,7 @@ nav li a:hover {
     z-index: -1
 }
 
-.project-left{
+.project-left {
     align-self: flex-start;
     margin-left: 22rem;
 }
@@ -276,7 +277,7 @@ nav li a:hover {
     }
 }
 
-.project-right{
+.project-right {
     align-self: flex-end;
     margin-right: 22rem;
 }
@@ -287,12 +288,110 @@ nav li a:hover {
     }
 }
 
-.project{
+.project {
     display: flex;
     position: relative;
     margin-bottom: 14rem;
     justify-content: flex-start;
 }
+
+.project_image-container {
+    position: relative;
+    background: #3216bb;
+    height: 70rem;
+    width: 100rem;
+}
+
+.project_image-image {
+    width: 85%;
+}
+
+.project_image-image img {
+    width: 100%;
+}
+
+.project_image-container-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.project_info{
+    position: relative;
+    top: 8rem;
+    height: fit-content;
+    padding: 1rem;
+    z-index: 99999;
+}
+
+
+.project-left .project_info {
+    left: -8rem;
+    margin-right: -2rem;
+}
+
+.project_title {
+    position:relative;
+    z-index:66;
+    font-size: 3.5rem;
+}
+
+.project_description {
+    position:relative;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-top: 3rem;
+    z-index:9999;
+}
+
+.project_live_link{
+    position:relative;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1;
+    margin-top: 3rem;
+    width: fit-content;
+    padding: 1rem 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project_live_link::after{
+    position:absolute;
+    content:"";
+    height:2px;
+    background-color: #ff4d5a;
+    width: 100%;
+    bottom: 1px;
+    display: block;
+    transform-origin:bottom;
+    transition: all 0.25s;
+    z-index:-1;
+}
+
+.project_live_link:hover:after {
+    height: 100%;
+}
+
+.project_live_link:hover {
+    color: #1a1a1a;
+}
+
+
+@media (max-width: 1500px) {
+    .project-right {
+        margin-right: 0;
+    }
+}
+
+
+
+
+
 
 
 
