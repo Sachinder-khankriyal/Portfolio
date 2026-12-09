@@ -168,7 +168,7 @@
             </div>
             <div class="project project-right">
                 <div class="project_info">
-                    <h3 class="project_title">Woo Cart <br/>E-Commerce Platform</h3>
+                    <h3 class="project_title">Woo Cart <br />E-Commerce Platform</h3>
                     <p class="project_description">A modern e-commerce platform for selling products online.</p>
                     <a href="#" target="_blank">
                         <div class="project_live_link">
@@ -182,7 +182,7 @@
                     </a>
                 </div>
                 <a href="#" target="_blank">
-                    <div class="project_image-container">
+                    <div class="project_image-container project_image-container-right">
                         <div class="project_image-image">
                             <img src="images/project.webp" alt="Project 2" />
                         </div>
@@ -191,14 +191,14 @@
             </div>
             <div class="project project-left">
                 <a href="#" target="_blank">
-                    <div class="project_image-container">
+                    <div class="project_image-container project_image-container-left">
                         <div class="project_image-image">
                             <img src="images/project.webp" alt="Project 1" />
                         </div>
                     </div>
                 </a>
                 <div class="project_info">
-                    <h3 class="project_title">BlueTravel <br/>Travel Planner App</h3>
+                    <h3 class="project_title">BlueTravel <br />Travel Planner App</h3>
                     <p class="project_description">A web app for planning and booking travel itineraries.</p>
                     <a href="#" target="_blank">
                         <div class="project_live_link">
@@ -214,7 +214,7 @@
             </div>
             <div class="project project-right">
                 <div class="project_info">
-                    <h3 class="project_title">Expenso <br/>Expense Tracker App</h3>
+                    <h3 class="project_title">Expenso <br />Expense Tracker App</h3>
                     <p class="project_description">A simple app for tracking and managing personal expenses.</p>
                     <a href="#" target="_blank">
                         <div class="project_live_link">
@@ -228,7 +228,7 @@
                     </a>
                 </div>
                 <a href="#" target="_blank">
-                    <div class="project_image-container">
+                    <div class="project_image-container project_image-container-right">
                         <div class="project_image-image">
                             <img src="images/project.webp" alt="Project 1" />
                         </div>
@@ -236,12 +236,18 @@
                 </a>
             </div>
         </section>
-        <section id="contact-section" aria-describedby="contact-heading">
-            <h2 id="contact-heading" class="section-heading">Contact</h2>
-            <input type="text" placeholder="Name" />
-            <input type="email" placeholder="Email" />
-            <textarea placeholder="Message"></textarea>
-            <button>SUBMIT</button>
+        <section id="contact-section" class="contact" aria-describedby="contact-heading">
+            <h2 id="contact-heading" class="section-heading contact_heading">Contact</h2>
+            <form class="contact_form">
+                <input class="contact_form-name" type="text" placeholder="Name" />
+                <input class="contact_form-email" type="email" placeholder="Email" />
+                <textarea placeholder="Message" class="contact_form-message"></textarea>
+                <div class="contact_form-submit">
+                    <button class="project_live_link contact_form-submit-btn">SUBMIT</button>
+                </div>
+                
+            </form>
+
         </section>
     </main>
 
